@@ -1,1 +1,2 @@
 # Task-5-
+Implementation of Decision Tree and Random Forest classification using Python and Scikit-learn. Includes tree visualization, overfitting analysis, model accuracy comparison, feature importance, confusion matrix, and 5-fold cross-validation using the Breast Cancer Wisconsin dataset. Completed as Task 5 of the Elevate Labs AI & ML Internship.
